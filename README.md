@@ -1,5 +1,7 @@
 # BeeDoo
 
+[English version](README_EN.md)
+
 BeeDoo est un robot d'accompagnement basé sur un [Reachy Mini](https://github.com/pollen-robotics/reachy_mini) (Pollen Robotics). Il parle français comme un enfant de 7 ans, reconnaît les visages et dit bonjour par le prénom, discute, propose des mini-applications (blague Toto, météo, heure et date…) et, si la personne l'accepte, se souvient de ce qu'elle lui dit.
 
 > **État du projet : en construction.** Le robot reconnaît et salue, discute, suit le visage, a des mini-applications, une mémoire facultative et une interface web. Il reste des mini-applications à écrire et des réglages à affiner.
